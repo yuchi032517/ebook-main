@@ -3,9 +3,7 @@ import * as pdfjsLib from 'pdfjs-dist'
 // Configure PDF.js worker
 // Default uses CDN worker (simple for demos). If your environment blocks CDN/CSP,
 // set VITE_PDFJS_WORKER_SRC in .env to point to a self-hosted worker.
-pdfjsLib.GlobalWorkerOptions.workerSrc =
-  import.meta.env.VITE_PDFJS_WORKER_SRC ||
-  `//cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.js`
+pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.mjs`
 
 export interface PDFPageImage {
   pageNumber: number
